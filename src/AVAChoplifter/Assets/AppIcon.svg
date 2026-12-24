@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAChoplifter's icon: a rescue helicopter hovering over desert dunes at sunset, its ladder let down to two
+       people waving to be picked up, on a dusk-sky tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns:
+       run make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for
+       24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3a8a"/>
+      <stop offset="0.6" stop-color="#d0607a"/>
+      <stop offset="1" stop-color="#ffa64a"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f6ff"/>
+      <stop offset="1" stop-color="#a8b4d0"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#sky)"/>
+  <g clip-path="url(#tile)">
+    <circle cx="196" cy="176" r="30" fill="#ffe08a"/>
+    <path d="M0 200 Q60 176 120 196 T256 188 V256 H0 Z" fill="#c8843a"/>
+    <path d="M0 222 Q80 204 150 222 T256 214 V256 H0 Z" fill="#8a5426"/>
+  </g>
+  <!-- the ladder -->
+  <g stroke="#2a2030" stroke-width="3">
+    <path d="M118 120 V182 M130 120 V182"/>
+    <path d="M118 134 H130 M118 148 H130 M118 162 H130 M118 176 H130"/>
+  </g>
+  <!-- two people waving -->
+  <g fill="#2a2030" stroke="#2a2030" stroke-linecap="round">
+    <circle cx="92" cy="186" r="6"/><path d="M92 192 V210 M92 210 l-6 12 M92 210 l6 12 M92 198 l-9 -10 M92 198 l9 4" stroke-width="5" fill="none"/>
+    <circle cx="156" cy="190" r="6"/><path d="M156 196 V214 M156 214 l-6 12 M156 214 l6 12 M156 202 l9 -10 M156 202 l-9 4" stroke-width="5" fill="none"/>
+  </g>
+  <!-- the helicopter: rotor, mast, cabin with a window, tail boom with its rotor, skids -->
+  <path d="M40 58 H200" stroke="#2a2030" stroke-width="7" stroke-linecap="round"/>
+  <path d="M120 58 V72" stroke="#2a2030" stroke-width="7"/>
+  <path d="M150 92 H222 L226 80 L234 80 L232 104 H150 Z" fill="url(#hull)" stroke="#2a2030" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M74 98 C74 80 92 70 120 70 C150 70 164 80 164 98 C164 112 152 120 132 120 H96 C82 120 74 110 74 98 Z" fill="url(#hull)" stroke="#2a2030" stroke-width="4"/>
+  <path d="M80 96 C82 84 94 78 110 78 V100 H80 Z" fill="#5ac8ff" stroke="#2a2030" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M128 92 H156" stroke="#ff7a2a" stroke-width="7"/>
+  <path d="M90 120 V128 M146 120 V128 M78 128 H158" stroke="#2a2030" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="230" cy="80" r="11" fill="none" stroke="#2a2030" stroke-width="3" stroke-dasharray="6 4"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#3a2a60" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
